@@ -1,4 +1,4 @@
-// Roll number: 25023 
+// Roll number: 26XXXXX
 
 #ifndef PICTURE_H
 #define PICTURE_H
@@ -9,27 +9,25 @@ struct Picture {
     int H;
 };
 
-
 struct Colour {
-	int r;
-	int g;
-	int b;
+    int r;
+    int g;
+    int b;
 };
 
 struct Pen {
-	Colour colour;
-	int size;            
-	bool filled;          
+    Colour colour;
+    int size;
+    bool filled;
 };
 
 enum ShapeType {
-	SHAPE_LINE,
-	SHAPE_RECTANGLE,
-	SHAPE_CIRCLE,
-	SHAPE_TRIANGLE,
-	SHAPE_ARC
+    SHAPE_LINE,
+    SHAPE_RECTANGLE,
+    SHAPE_CIRCLE,
+    SHAPE_TRIANGLE,
+    SHAPE_ARC
 };
-
 
 bool load_bmp(Picture& img, const char* filename);
 bool save_bmp(Picture& img, const char* filename);
@@ -41,8 +39,7 @@ void rectangle(Picture& img, int x1, int y1, int x2, int y2, Pen pen);
 void circle(Picture& img, int cx, int cy, int radius, Pen pen);
 void triangle(Picture& img, int x1, int y1, int x2, int y2, int x3, int y3, Pen pen);
 void arc(Picture& img, int cx, int cy, int radius, int startDegrees, int endDegrees, Pen pen);
-void shape(Picture& img, ShapeType type, int x1, int y1, int x2, int y2,
-           Pen pen, int arcStart, int arcEnd);
+void shape(Picture& img, ShapeType type, int x1, int y1, int x2, int y2, Pen pen, int arcStart, int arcEnd);
 
 void stretch(Picture& img, int newWidth, int newHeight);
 void scale(Picture& img, int percent);
@@ -60,4 +57,4 @@ int read_digits(Picture& img, int x1, int y1, int x2, int y2, char answer[], int
 bool read_number(int& number);
 bool read_text(char buffer[], int maxLength);
 
-#endif 
+#endif
